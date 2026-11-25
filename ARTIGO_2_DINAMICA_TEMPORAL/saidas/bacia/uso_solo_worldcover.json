@@ -1,0 +1,54 @@
+{
+ "produto": "ESA WorldCover 10 m 2021 v200 (tile S09W036), lido por /vsicurl/ do bucket esa-worldcover (AWS)",
+ "legenda": {
+  "10": "Tree cover",
+  "20": "Shrubland",
+  "30": "Grassland",
+  "40": "Cropland",
+  "50": "Built-up",
+  "60": "Bare / sparse vegetation",
+  "70": "Snow and ice",
+  "80": "Permanent water bodies",
+  "90": "Herbaceous wetland",
+  "95": "Mangroves",
+  "100": "Moss and lichen"
+ },
+ "resultados": {
+  "cavouco_afluentes": {
+   "area_km2": 2.775,
+   "n_pixels": 32797,
+   "fracoes_pct": {
+    "Tree cover": 20.6,
+    "Grassland": 6.6,
+    "Cropland": 0.0,
+    "Built-up": 72.6,
+    "Bare / sparse vegetation": 0.1,
+    "Herbaceous wetland": 0.0
+   }
+  },
+  "rede_osm_toda": {
+   "area_km2": 3.292,
+   "n_pixels": 38905,
+   "fracoes_pct": {
+    "Tree cover": 20.0,
+    "Grassland": 7.0,
+    "Cropland": 0.0,
+    "Built-up": 72.9,
+    "Bare / sparse vegetation": 0.1,
+    "Herbaceous wetland": 0.0
+   }
+  },
+  "mde_ajustado_galerias_60m": {
+   "area_km2": 4.324,
+   "n_pixels": 51081,
+   "fracoes_pct": {
+    "Tree cover": 16.7,
+    "Grassland": 7.1,
+    "Cropland": 0.1,
+    "Built-up": 76.0,
+    "Bare / sparse vegetation": 0.1,
+    "Herbaceous wetland": 0.0
+   }
+  }
+ }
+}

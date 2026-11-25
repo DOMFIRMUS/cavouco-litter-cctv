@@ -1,0 +1,55 @@
+{
+  "2": {
+    "jusante_sinal_eixo": -1.0,
+    "n_janelas": 2732,
+    "mediana_px_s": 1.140708668782903,
+    "frac_montante": 0.0014641288433382138,
+    "frac_parado": 0.6797218155197657,
+    "r_deriva_dhdt": 0.031141940144444154,
+    "jusante_atual_yaml": [
+      -0.57,
+      0.82
+    ],
+    "confirmado_yaml": "dados_e_anotador"
+  },
+  "3": {
+    "jusante_sinal_eixo": -1.0,
+    "n_janelas": 10843,
+    "mediana_px_s": 2.08938710650379,
+    "frac_montante": 0.0010144793876233514,
+    "frac_parado": 0.48612007746933505,
+    "r_deriva_dhdt": 0.17570374585010848,
+    "jusante_atual_yaml": [
+      -0.88,
+      0.47
+    ],
+    "confirmado_yaml": true
+  },
+  "4": {
+    "jusante_sinal_eixo": -1.0,
+    "n_janelas": 3126,
+    "mediana_px_s": 0.5995351181316322,
+    "frac_montante": 0.0009596928982725527,
+    "frac_parado": 0.8509277031349968,
+    "r_deriva_dhdt": 0.08960974847287075,
+    "jusante_atual_yaml": [
+      -0.885,
+      0.466
+    ],
+    "confirmado_yaml": "anotador"
+  },
+  "5": {
+    "jusante_sinal_eixo": -1.0,
+    "n_janelas": 3672,
+    "mediana_px_s": 0.7589580744964535,
+    "frac_montante": 0.006263616557734205,
+    "frac_parado": 0.855119825708061,
+    "r_deriva_dhdt": -0.002198231605842735,
+    "jusante_atual_yaml": [
+      -0.68,
+      0.73
+    ],
+    "confirmado_yaml": "dados_e_anotador"
+  },
+  "_gravacoes_ilegiveis": []
+}

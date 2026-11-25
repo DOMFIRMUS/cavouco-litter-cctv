@@ -1,0 +1,10 @@
+{
+  "n_gravacoes": 7513,
+  "decod_quadros_por_s": 74.27785419532326,
+  "ms_por_quadro_decod": 13.462962962962964,
+  "ms_por_quadro_det_igpu": 21.511111111111113,
+  "min_cache_por_hora_video": 0.9983333333333333,
+  "min_det_por_hora_video": 0.6376666666666666,
+  "frac_tempo_fluxo": 0.21975425330812856,
+  "quadros_cache_por_hora": 1800.0
+}

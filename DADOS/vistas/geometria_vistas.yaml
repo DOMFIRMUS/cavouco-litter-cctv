@@ -1,0 +1,56 @@
+# Geometria das vistas contáveis (pixels do quadro 1920x1080), definida em 26/10/2026 sobre os quadros
+# representativos com grade (DADOS/vistas/grade_vista_NN.jpg, gerados por _comum/grade_vistas.py).
+#
+# eixo do canal: direção do muro/margem visível; linha de contagem: perpendicular ao eixo, cruzando a água;
+# agua: polígono da superfície da água sem muro, plantas em primeiro plano, grama e legenda de data/hora;
+# muro: transecto do topo do muro para dentro da água (nível d'água pela imagem; só vistas com muro).
+# jusante: nas quatro vistas contáveis, rumo ao canto inferior esquerdo da imagem (as quatro mostram o canal com a
+# mesma orientação, muro no alto à esquerda); conferido em 02/11/2026 pelo sentido de 98–99 % dos cruzamentos e da
+# deriva superficial no acervo inteiro e pelo Jean nos trechos de contagem manual.
+vistas:
+  2:
+    eixo: [0.57, -0.82]
+    linha: [[304, 84], [1616, 996]]
+    # invertido em 02/11/2026 com a confirmação do Jean: no acervo inteiro, 99 % dos 3.183 cruzamentos contados e a
+    # deriva superficial seguem −eixo (rumo ao canto inferior esquerdo, como nas vistas 3 e 4), na enchente e na
+    # vazante; a seta usada até então (+eixo, confirmada em 30/10 só pela inspeção de trechos) apontava para montante
+    jusante: [-0.57, 0.82]
+    jusante_confirmado: dados_e_anotador
+    agua: [[0, 200], [200, 0], [1920, 0], [1920, 800], [1750, 1000], [1480, 1000], [1480, 1080], [0, 1080]]
+    valida: true
+  3:
+    eixo: [0.88, -0.47]
+    linha: [[730, 0], [1310, 1080]]
+    # confirmado em 26/10/2026 pela deriva superficial de 09–10/10/2024: mediana −12 px/s ao longo do eixo
+    # (rumo ao canto inferior esquerdo), quase nula perto da preamar (remanso de maré), raramente positiva
+    jusante: [-0.88, 0.47]
+    jusante_confirmado: true
+    agua: [[0, 600], [1100, 0], [1920, 0], [1920, 1000], [1480, 1000], [1480, 1080], [0, 1080]]
+    muro: [[250, 60], [720, 940]]
+    valida: true
+  4:
+    eixo: [0.885, -0.466]
+    linha: [[830, 0], [1330, 980]]
+    # sinal da mediana da deriva (ARTIGO_2/codigo/01_deriva_mare.py, 26/10/2026, 126 janelas): −eixo;
+    # confirmado em 30/10/2026 pelo Jean na contagem manual (a seta aponta para jusante)
+    jusante: [-0.885, 0.466]
+    jusante_confirmado: anotador
+    agua: [[0, 420], [780, 0], [1920, 0], [1920, 860], [1800, 1000], [1480, 1000], [1480, 1080], [1420, 1080],
+           [1420, 800], [1160, 800], [1160, 1080], [560, 1080], [560, 700], [0, 740]]
+    muro: [[200, 80], [620, 880]]
+    valida: true
+  5:
+    eixo: [0.68, -0.73]
+    linha: [[376, 0], [1544, 1080]]
+    # 30/10/2026: trocada para +eixo depois do trecho T24 (2026-05-30 16h), gravado no estofo da preamar, com a
+    # superfície quase parada e nenhum cruzamento automático. Voltou a −eixo em 02/11/2026 com a confirmação do Jean:
+    # no acervo inteiro, 98 % dos 2.221 cruzamentos contados e a deriva superficial seguem −eixo (rumo ao canto
+    # inferior esquerdo, como nas vistas 3 e 4), na enchente e na vazante
+    jusante: [-0.68, 0.73]
+    jusante_confirmado: dados_e_anotador
+    agua: [[260, 0], [1920, 0], [1920, 800], [1700, 1000], [1480, 1000], [1480, 1080], [0, 1080], [0, 160]]
+    valida: true
+  1:
+    valida: false   # ecobarreira (vista aberta): sem contagem; usada para a análise do estoque retido
+  6:
+    valida: false   # preset aberto de jun–jul/2024: sem contagem

@@ -1,0 +1,278 @@
+{
+ "wc2021_v200.tif": {
+  "cavouco_afluentes": {
+   "centro_pixel": {
+    "Tree cover": 20.64,
+    "Grassland": 6.59,
+    "Cropland": 0.04,
+    "Built-up": 72.61,
+    "Bare / sparse vegetation": 0.12,
+    "Herbaceous wetland": 0.0
+   },
+   "n_pixels_centro": 32797,
+   "all_touched": {
+    "Tree cover": 20.82,
+    "Grassland": 6.5,
+    "Cropland": 0.04,
+    "Built-up": 72.5,
+    "Bare / sparse vegetation": 0.12,
+    "Permanent water bodies": 0.01,
+    "Herbaceous wetland": 0.02
+   },
+   "fracao_area": {
+    "Tree cover": 20.6,
+    "Grassland": 6.59,
+    "Cropland": 0.04,
+    "Built-up": 72.65,
+    "Bare / sparse vegetation": 0.12,
+    "Permanent water bodies": 0.0,
+    "Herbaceous wetland": 0.0
+   },
+   "pixels_equivalentes_fracao": 32762.1
+  },
+  "rede_osm_toda": {
+   "centro_pixel": {
+    "Tree cover": 20.01,
+    "Grassland": 6.98,
+    "Cropland": 0.04,
+    "Built-up": 72.86,
+    "Bare / sparse vegetation": 0.11,
+    "Herbaceous wetland": 0.0
+   },
+   "n_pixels_centro": 38905,
+   "all_touched": {
+    "Tree cover": 20.11,
+    "Grassland": 6.87,
+    "Cropland": 0.04,
+    "Built-up": 72.86,
+    "Bare / sparse vegetation": 0.1,
+    "Permanent water bodies": 0.01,
+    "Herbaceous wetland": 0.02
+   },
+   "fracao_area": {
+    "Tree cover": 19.98,
+    "Grassland": 6.98,
+    "Cropland": 0.04,
+    "Built-up": 72.89,
+    "Bare / sparse vegetation": 0.11,
+    "Permanent water bodies": 0.0,
+    "Herbaceous wetland": 0.0
+   },
+   "pixels_equivalentes_fracao": 38871.4
+  },
+  "mde_ajustado_galerias_60m": {
+   "centro_pixel": {
+    "Tree cover": 16.71,
+    "Grassland": 7.1,
+    "Cropland": 0.05,
+    "Built-up": 76.02,
+    "Bare / sparse vegetation": 0.12,
+    "Herbaceous wetland": 0.0
+   },
+   "n_pixels_centro": 51081,
+   "all_touched": {
+    "Tree cover": 16.75,
+    "Grassland": 7.1,
+    "Cropland": 0.05,
+    "Built-up": 75.96,
+    "Bare / sparse vegetation": 0.13,
+    "Permanent water bodies": 0.0,
+    "Herbaceous wetland": 0.01
+   },
+   "fracao_area": {
+    "Tree cover": 16.69,
+    "Grassland": 7.08,
+    "Cropland": 0.05,
+    "Built-up": 76.05,
+    "Bare / sparse vegetation": 0.12,
+    "Permanent water bodies": 0.0,
+    "Herbaceous wetland": 0.0
+   },
+   "pixels_equivalentes_fracao": 51060.6
+  }
+ },
+ "wc2020_v100.tif": {
+  "cavouco_afluentes": {
+   "centro_pixel": {
+    "Tree cover": 23.77,
+    "Grassland": 6.97,
+    "Built-up": 65.84,
+    "Bare / sparse vegetation": 3.4,
+    "Permanent water bodies": 0.02,
+    "Herbaceous wetland": 0.01
+   },
+   "n_pixels_centro": 32797,
+   "all_touched": {
+    "Tree cover": 23.97,
+    "Grassland": 6.95,
+    "Built-up": 65.66,
+    "Bare / sparse vegetation": 3.39,
+    "Permanent water bodies": 0.02,
+    "Herbaceous wetland": 0.03
+   },
+   "fracao_area": {
+    "Tree cover": 23.71,
+    "Grassland": 6.98,
+    "Built-up": 65.89,
+    "Bare / sparse vegetation": 3.39,
+    "Permanent water bodies": 0.02,
+    "Herbaceous wetland": 0.01
+   },
+   "pixels_equivalentes_fracao": 32762.1
+  },
+  "rede_osm_toda": {
+   "centro_pixel": {
+    "Tree cover": 23.05,
+    "Grassland": 7.17,
+    "Cropland": 0.02,
+    "Built-up": 66.56,
+    "Bare / sparse vegetation": 3.17,
+    "Permanent water bodies": 0.02,
+    "Herbaceous wetland": 0.01
+   },
+   "n_pixels_centro": 38905,
+   "all_touched": {
+    "Tree cover": 23.15,
+    "Grassland": 7.12,
+    "Cropland": 0.02,
+    "Built-up": 66.5,
+    "Bare / sparse vegetation": 3.16,
+    "Permanent water bodies": 0.02,
+    "Herbaceous wetland": 0.02
+   },
+   "fracao_area": {
+    "Tree cover": 23.02,
+    "Grassland": 7.17,
+    "Cropland": 0.02,
+    "Built-up": 66.6,
+    "Bare / sparse vegetation": 3.16,
+    "Permanent water bodies": 0.02,
+    "Herbaceous wetland": 0.01
+   },
+   "pixels_equivalentes_fracao": 38871.4
+  },
+  "mde_ajustado_galerias_60m": {
+   "centro_pixel": {
+    "Tree cover": 19.64,
+    "Grassland": 7.44,
+    "Cropland": 0.08,
+    "Built-up": 69.75,
+    "Bare / sparse vegetation": 3.08,
+    "Permanent water bodies": 0.01,
+    "Herbaceous wetland": 0.01
+   },
+   "n_pixels_centro": 51081,
+   "all_touched": {
+    "Tree cover": 19.66,
+    "Grassland": 7.5,
+    "Cropland": 0.08,
+    "Built-up": 69.66,
+    "Bare / sparse vegetation": 3.06,
+    "Permanent water bodies": 0.01,
+    "Herbaceous wetland": 0.02
+   },
+   "fracao_area": {
+    "Tree cover": 19.62,
+    "Grassland": 7.44,
+    "Cropland": 0.08,
+    "Built-up": 69.77,
+    "Bare / sparse vegetation": 3.07,
+    "Permanent water bodies": 0.01,
+    "Herbaceous wetland": 0.01
+   },
+   "pixels_equivalentes_fracao": 51060.6
+  }
+ },
+ "worldcover2021_recorte.tif": {
+  "cavouco_afluentes": {
+   "centro_pixel": {
+    "Tree cover": 20.64,
+    "Grassland": 6.59,
+    "Cropland": 0.04,
+    "Built-up": 72.61,
+    "Bare / sparse vegetation": 0.12,
+    "Herbaceous wetland": 0.0
+   },
+   "n_pixels_centro": 32797,
+   "all_touched": {
+    "Tree cover": 20.82,
+    "Grassland": 6.5,
+    "Cropland": 0.04,
+    "Built-up": 72.5,
+    "Bare / sparse vegetation": 0.12,
+    "Permanent water bodies": 0.01,
+    "Herbaceous wetland": 0.02
+   },
+   "fracao_area": {
+    "Tree cover": 20.6,
+    "Grassland": 6.59,
+    "Cropland": 0.04,
+    "Built-up": 72.65,
+    "Bare / sparse vegetation": 0.12,
+    "Permanent water bodies": 0.0,
+    "Herbaceous wetland": 0.0
+   },
+   "pixels_equivalentes_fracao": 32762.1
+  },
+  "rede_osm_toda": {
+   "centro_pixel": {
+    "Tree cover": 20.01,
+    "Grassland": 6.98,
+    "Cropland": 0.04,
+    "Built-up": 72.86,
+    "Bare / sparse vegetation": 0.11,
+    "Herbaceous wetland": 0.0
+   },
+   "n_pixels_centro": 38905,
+   "all_touched": {
+    "Tree cover": 20.11,
+    "Grassland": 6.87,
+    "Cropland": 0.04,
+    "Built-up": 72.86,
+    "Bare / sparse vegetation": 0.1,
+    "Permanent water bodies": 0.01,
+    "Herbaceous wetland": 0.02
+   },
+   "fracao_area": {
+    "Tree cover": 19.98,
+    "Grassland": 6.98,
+    "Cropland": 0.04,
+    "Built-up": 72.89,
+    "Bare / sparse vegetation": 0.11,
+    "Permanent water bodies": 0.0,
+    "Herbaceous wetland": 0.0
+   },
+   "pixels_equivalentes_fracao": 38871.4
+  },
+  "mde_ajustado_galerias_60m": {
+   "centro_pixel": {
+    "Tree cover": 16.71,
+    "Grassland": 7.1,
+    "Cropland": 0.05,
+    "Built-up": 76.02,
+    "Bare / sparse vegetation": 0.12,
+    "Herbaceous wetland": 0.0
+   },
+   "n_pixels_centro": 51081,
+   "all_touched": {
+    "Tree cover": 16.75,
+    "Grassland": 7.1,
+    "Cropland": 0.05,
+    "Built-up": 75.96,
+    "Bare / sparse vegetation": 0.13,
+    "Permanent water bodies": 0.0,
+    "Herbaceous wetland": 0.01
+   },
+   "fracao_area": {
+    "Tree cover": 16.69,
+    "Grassland": 7.08,
+    "Cropland": 0.05,
+    "Built-up": 76.05,
+    "Bare / sparse vegetation": 0.12,
+    "Permanent water bodies": 0.0,
+    "Herbaceous wetland": 0.0
+   },
+   "pixels_equivalentes_fracao": 51060.6
+  }
+ }
+}

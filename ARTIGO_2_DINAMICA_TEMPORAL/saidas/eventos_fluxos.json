@@ -1,0 +1,308 @@
+{
+  "n_eventos_chuva": 138,
+  "n_eventos_observados": 52,
+  "n_eventos_obs_inteiro": 0,
+  "evento_dur_mediana_h": 27.0,
+  "evento_total_mediana_mm": 10.35,
+  "evento_secos_mediana_d": 1.9166666666666667,
+  "comp_total_mediana_mm": 12.2,
+  "limiar_secos_d": 1.125,
+  "composta": {
+    "n_eventos": 26,
+    "taxa_antes_h": 1.8278974292137764,
+    "razao": 2.315329410452705,
+    "razao_ic": [
+      1.4364313431877744,
+      3.7536090796831667
+    ],
+    "pico_h": 13,
+    "pico_ic": [
+      7,
+      13
+    ]
+  },
+  "composta_grupos": {
+    "chuva_maior": {
+      "n_eventos": 13,
+      "taxa_antes_h": 2.102337944783423,
+      "razao": 1.8369358529381026,
+      "razao_ic": [
+        1.0323206384501755,
+        3.8092698553836053
+      ],
+      "pico_h": 13,
+      "pico_ic": [
+        6,
+        22
+      ]
+    },
+    "chuva_menor": {
+      "n_eventos": 13,
+      "taxa_antes_h": 1.5065780166926015,
+      "razao": 3.1522270730855277,
+      "razao_ic": [
+        1.6253048445021383,
+        6.82379821458201
+      ],
+      "pico_h": 11,
+      "pico_ic": [
+        4,
+        12
+      ]
+    },
+    "secos_longo": {
+      "n_eventos": 13,
+      "taxa_antes_h": 1.421102798879293,
+      "razao": 2.369074827060523,
+      "razao_ic": [
+        0.9551188274606467,
+        4.700193643712562
+      ],
+      "pico_h": 13,
+      "pico_ic": [
+        6,
+        22
+      ]
+    },
+    "secos_curto": {
+      "n_eventos": 13,
+      "taxa_antes_h": 2.3541721161391576,
+      "razao": 2.101155196688776,
+      "razao_ic": [
+        1.1540702527540911,
+        5.088114036115508
+      ],
+      "pico_h": 11,
+      "pico_ic": [
+        7,
+        16
+      ]
+    }
+  },
+  "correcao": {
+    "precisao": 0.8695652173913043,
+    "revocacao": 0.7142857142857143,
+    "fonte": "anotações do PROSHEA, vídeos de teste e validação (Artigo 1)"
+  },
+  "fluxo_bruto": 10448,
+  "fluxo_liquido": 10204,
+  "razao_liquido_bruto": 0.9766462480857581,
+  "fluxos": [
+    {
+      "estacao": "todas",
+      "variavel": "n_total_jus",
+      "media": 42.730054901043026,
+      "ic_inf": 35.00619807552703,
+      "ic_sup": 51.67748053854655,
+      "n_dias": 309
+    },
+    {
+      "estacao": "todas",
+      "variavel": "n_total_mon",
+      "media": 0.5078169037063491,
+      "ic_inf": 0.36342651193985426,
+      "ic_sup": 0.6553653593989052,
+      "n_dias": 309
+    },
+    {
+      "estacao": "todas",
+      "variavel": "n_plast_jus",
+      "media": 14.131030417391448,
+      "ic_inf": 10.760809370060908,
+      "ic_sup": 17.75453146630181,
+      "n_dias": 309
+    },
+    {
+      "estacao": "chuvosa",
+      "variavel": "n_total_jus",
+      "media": 53.77504868941041,
+      "ic_inf": 41.898884572675314,
+      "ic_sup": 68.36647276393244,
+      "n_dias": 160
+    },
+    {
+      "estacao": "chuvosa",
+      "variavel": "n_total_mon",
+      "media": 0.5813809303441447,
+      "ic_inf": 0.37443109662524293,
+      "ic_sup": 0.8344912132710279,
+      "n_dias": 160
+    },
+    {
+      "estacao": "chuvosa",
+      "variavel": "n_plast_jus",
+      "media": 20.6118978281065,
+      "ic_inf": 15.377102351620952,
+      "ic_sup": 26.374969265452958,
+      "n_dias": 160
+    },
+    {
+      "estacao": "seca",
+      "variavel": "n_total_jus",
+      "media": 30.869658886688793,
+      "ic_inf": 25.37738933792826,
+      "ic_sup": 37.31394773407628,
+      "n_dias": 149
+    },
+    {
+      "estacao": "seca",
+      "variavel": "n_total_mon",
+      "media": 0.42882197577314585,
+      "ic_inf": 0.25517010788128613,
+      "ic_sup": 0.6199728182600756,
+      "n_dias": 149
+    },
+    {
+      "estacao": "seca",
+      "variavel": "n_plast_jus",
+      "media": 7.17170970789877,
+      "ic_inf": 5.5326111136369525,
+      "ic_sup": 9.266858206517293,
+      "n_dias": 149
+    },
+    {
+      "estacao": "v3_chuvosa",
+      "variavel": "n_total_jus",
+      "media": 22.93797062206568,
+      "ic_inf": 18.131488409403822,
+      "ic_sup": 28.237456812651008,
+      "n_dias": 41
+    },
+    {
+      "estacao": "v3_chuvosa",
+      "variavel": "n_total_mon",
+      "media": 0.24843085806694978,
+      "ic_inf": 0.05936719587389289,
+      "ic_sup": 0.5067022620532611,
+      "n_dias": 41
+    },
+    {
+      "estacao": "v3_chuvosa",
+      "variavel": "n_plast_jus",
+      "media": 7.721931015128318,
+      "ic_inf": 3.5389923748776537,
+      "ic_sup": 11.685162537226764,
+      "n_dias": 41
+    },
+    {
+      "estacao": "v3_seca",
+      "variavel": "n_total_jus",
+      "media": 28.31262359306997,
+      "ic_inf": 22.478982553361103,
+      "ic_sup": 35.48521694788864,
+      "n_dias": 120
+    },
+    {
+      "estacao": "v3_seca",
+      "variavel": "n_total_mon",
+      "media": 0.3996306541202052,
+      "ic_inf": 0.21295461470465193,
+      "ic_sup": 0.6301118059289702,
+      "n_dias": 120
+    },
+    {
+      "estacao": "v3_seca",
+      "variavel": "n_plast_jus",
+      "media": 7.200965152815491,
+      "ic_inf": 5.240474327801281,
+      "ic_sup": 9.600548606655325,
+      "n_dias": 120
+    },
+    {
+      "estacao": "v2",
+      "variavel": "n_total_jus",
+      "media": 94.5783962850079,
+      "ic_inf": 73.46125339558891,
+      "ic_sup": 119.13117919840394,
+      "n_dias": 45
+    },
+    {
+      "estacao": "v2",
+      "variavel": "n_total_mon",
+      "media": 0.6011309065912006,
+      "ic_inf": 0.3123286800843452,
+      "ic_sup": 0.8845956185660715,
+      "n_dias": 45
+    },
+    {
+      "estacao": "v2",
+      "variavel": "n_plast_jus",
+      "media": 30.105458981257808,
+      "ic_inf": 18.61242529981635,
+      "ic_sup": 42.72034237294617,
+      "n_dias": 45
+    },
+    {
+      "estacao": "v3",
+      "variavel": "n_total_jus",
+      "media": 26.943923147037815,
+      "ic_inf": 22.302558382466064,
+      "ic_sup": 32.414938379565825,
+      "n_dias": 161
+    },
+    {
+      "estacao": "v3",
+      "variavel": "n_total_mon",
+      "media": 0.36112635823086686,
+      "ic_inf": 0.21314531111617174,
+      "ic_sup": 0.530261960277092,
+      "n_dias": 161
+    },
+    {
+      "estacao": "v3",
+      "variavel": "n_plast_jus",
+      "media": 7.3336334780007455,
+      "ic_inf": 5.554842536722879,
+      "ic_sup": 9.46672451428779,
+      "n_dias": 161
+    },
+    {
+      "estacao": "v4",
+      "variavel": "n_total_jus",
+      "media": 40.501853845595626,
+      "ic_inf": 34.47338307443414,
+      "ic_sup": 46.398848973145654,
+      "n_dias": 47
+    },
+    {
+      "estacao": "v4",
+      "variavel": "n_total_mon",
+      "media": 0.41681932339457367,
+      "ic_inf": 0.15785790585339995,
+      "ic_sup": 0.7264018428403253,
+      "n_dias": 47
+    },
+    {
+      "estacao": "v4",
+      "variavel": "n_plast_jus",
+      "media": 9.1020587839319,
+      "ic_inf": 6.043329099554557,
+      "ic_sup": 12.60025031855403,
+      "n_dias": 47
+    },
+    {
+      "estacao": "v5",
+      "variavel": "n_total_jus",
+      "media": 48.32143525322958,
+      "ic_inf": 40.08046262500021,
+      "ic_sup": 56.58209896399982,
+      "n_dias": 56
+    },
+    {
+      "estacao": "v5",
+      "variavel": "n_total_mon",
+      "media": 0.9309407245347023,
+      "ic_inf": 0.5389951020152075,
+      "ic_sup": 1.4050001036971242,
+      "n_dias": 56
+    },
+    {
+      "estacao": "v5",
+      "variavel": "n_plast_jus",
+      "media": 25.057696285972074,
+      "ic_inf": 20.670976045552866,
+      "ic_sup": 29.385082892576524,
+      "n_dias": 56
+    }
+  ]
+}

@@ -1,0 +1,350 @@
+{
+ "ways": [
+  {
+   "id": 103725552,
+   "name": "Canal do Cavouco",
+   "waterway": "canal",
+   "tunnel": null,
+   "covered": null,
+   "layer": null,
+   "length_m": 356.6,
+   "start": [
+    -34.9279971,
+    -8.0409205
+   ],
+   "end": [
+    -34.9257076,
+    -8.0391066
+   ]
+  },
+  {
+   "id": 186978520,
+   "name": "Canal do Cavouco",
+   "waterway": "canal",
+   "tunnel": null,
+   "covered": null,
+   "layer": null,
+   "length_m": 39.2,
+   "start": [
+    -34.9402846,
+    -8.046976
+   ],
+   "end": [
+    -34.9399299,
+    -8.0469951
+   ]
+  },
+  {
+   "id": 186981239,
+   "name": "Canal do Cavouco",
+   "waterway": "canal",
+   "tunnel": null,
+   "covered": null,
+   "layer": null,
+   "length_m": 25.0,
+   "start": [
+    -34.9309817,
+    -8.0449447
+   ],
+   "end": [
+    -34.9309229,
+    -8.0447267
+   ]
+  },
+  {
+   "id": 186981240,
+   "name": "Canal do Cavoco",
+   "waterway": "canal",
+   "tunnel": null,
+   "covered": null,
+   "layer": null,
+   "length_m": 894.3,
+   "start": [
+    -34.9309229,
+    -8.0447267
+   ],
+   "end": [
+    -34.9279971,
+    -8.0409205
+   ]
+  },
+  {
+   "id": 317208206,
+   "name": "Canal do Cavouco",
+   "waterway": "canal",
+   "tunnel": null,
+   "covered": null,
+   "layer": null,
+   "length_m": 94.4,
+   "start": [
+    -34.9313527,
+    -8.0457138
+   ],
+   "end": [
+    -34.9309817,
+    -8.0449447
+   ]
+  },
+  {
+   "id": 479419757,
+   "name": "Riacho do Cavouco",
+   "waterway": "stream",
+   "tunnel": null,
+   "covered": null,
+   "layer": null,
+   "length_m": 236.0,
+   "start": [
+    -34.9553907,
+    -8.0525956
+   ],
+   "end": [
+    -34.9534952,
+    -8.0520737
+   ]
+  },
+  {
+   "id": 682032925,
+   "name": "Canal do Cavouco",
+   "waterway": "canal",
+   "tunnel": null,
+   "covered": null,
+   "layer": null,
+   "length_m": 671.3,
+   "start": [
+    -34.9453821,
+    -8.049475
+   ],
+   "end": [
+    -34.9402846,
+    -8.046976
+   ]
+  },
+  {
+   "id": 682032981,
+   "name": "Canal do Cavouco",
+   "waterway": "canal",
+   "tunnel": null,
+   "covered": null,
+   "layer": null,
+   "length_m": 410.8,
+   "start": [
+    -34.9399299,
+    -8.0469951
+   ],
+   "end": [
+    -34.9362076,
+    -8.0469832
+   ]
+  },
+  {
+   "id": 683250239,
+   "name": "Canal do Cavouco",
+   "waterway": "canal",
+   "tunnel": null,
+   "covered": null,
+   "layer": null,
+   "length_m": 1123.1,
+   "start": [
+    -34.953187,
+    -8.0521091
+   ],
+   "end": [
+    -34.9475362,
+    -8.0482005
+   ]
+  },
+  {
+   "id": 684036599,
+   "name": "Riacho do Cavouco",
+   "waterway": "stream",
+   "tunnel": null,
+   "covered": null,
+   "layer": null,
+   "length_m": 426.8,
+   "start": [
+    -34.9554364,
+    -8.0495023
+   ],
+   "end": [
+    -34.9553907,
+    -8.0525956
+   ]
+  },
+  {
+   "id": 684036601,
+   "name": "Riacho do Cavouco",
+   "waterway": "stream",
+   "tunnel": "culvert",
+   "covered": null,
+   "layer": "-1",
+   "length_m": 13.7,
+   "start": [
+    -34.9541791,
+    -8.048025
+   ],
+   "end": [
+    -34.954281,
+    -8.048096
+   ]
+  },
+  {
+   "id": 684036602,
+   "name": "Riacho do Cavouco",
+   "waterway": "stream",
+   "tunnel": null,
+   "covered": null,
+   "layer": null,
+   "length_m": 26.7,
+   "start": [
+    -34.9539815,
+    -8.0478877
+   ],
+   "end": [
+    -34.9541791,
+    -8.048025
+   ]
+  },
+  {
+   "id": 684036604,
+   "name": "Riacho do Cavouco",
+   "waterway": "stream",
+   "tunnel": "culvert",
+   "covered": null,
+   "layer": "-1",
+   "length_m": 17.6,
+   "start": [
+    -34.9554786,
+    -8.0493489
+   ],
+   "end": [
+    -34.9554364,
+    -8.0495023
+   ]
+  },
+  {
+   "id": 684036606,
+   "name": "Riacho do Cavouco",
+   "waterway": "stream",
+   "tunnel": null,
+   "covered": null,
+   "layer": null,
+   "length_m": 203.6,
+   "start": [
+    -34.954281,
+    -8.048096
+   ],
+   "end": [
+    -34.9554786,
+    -8.0493489
+   ]
+  },
+  {
+   "id": 688310553,
+   "name": "Riacho do Cavouco",
+   "waterway": "stream",
+   "tunnel": "culvert",
+   "covered": null,
+   "layer": "-1",
+   "length_m": 25.9,
+   "start": [
+    -34.9534952,
+    -8.0520737
+   ],
+   "end": [
+    -34.9532617,
+    -8.0520964
+   ]
+  },
+  {
+   "id": 688310554,
+   "name": "Riacho do Cavouco",
+   "waterway": "stream",
+   "tunnel": null,
+   "covered": null,
+   "layer": null,
+   "length_m": 8.4,
+   "start": [
+    -34.9532617,
+    -8.0520964
+   ],
+   "end": [
+    -34.953187,
+    -8.0521091
+   ]
+  },
+  {
+   "id": 789804995,
+   "name": "Canal do Cavouco",
+   "waterway": "canal",
+   "tunnel": "culvert",
+   "covered": null,
+   "layer": "-1",
+   "length_m": 46.6,
+   "start": [
+    -34.9457912,
+    -8.0493681
+   ],
+   "end": [
+    -34.9453821,
+    -8.049475
+   ]
+  },
+  {
+   "id": 789804996,
+   "name": "Canal do Cavouco",
+   "waterway": "canal",
+   "tunnel": null,
+   "covered": null,
+   "layer": null,
+   "length_m": 258.1,
+   "start": [
+    -34.9475362,
+    -8.0482005
+   ],
+   "end": [
+    -34.9457912,
+    -8.0493681
+   ]
+  },
+  {
+   "id": 831941609,
+   "name": "Canal do Cavouco",
+   "waterway": "canal",
+   "tunnel": null,
+   "covered": null,
+   "layer": null,
+   "length_m": 594.8,
+   "start": [
+    -34.9362076,
+    -8.0469832
+   ],
+   "end": [
+    -34.9313527,
+    -8.0457138
+   ]
+  }
+ ],
+ "total_m": 5472.9,
+ "foz_lonlat": [
+  -34.9257076,
+  -8.0391066
+ ],
+ "foz_dist_capibaribe_m": 0.0,
+ "touching": [
+  {
+   "id": 199663968,
+   "name": null,
+   "waterway": "canal",
+   "tunnel": null,
+   "length_m": 944.0
+  },
+  {
+   "id": 772281207,
+   "name": null,
+   "waterway": "stream",
+   "tunnel": null,
+   "length_m": 22.5
+  }
+ ],
+ "osm_base": "2026-11-25T03:20:28Z"
+}

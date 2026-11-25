@@ -1,0 +1,22 @@
+{
+  "imagens": 1800,
+  "com_gravacao_identificada": 1469,
+  "gravacoes_distintas": 55,
+  "por_divisao_da_gravacao": {
+    "train": 847,
+    "fora do conjunto anotado": 327,
+    "test": 294,
+    "val": 1
+  },
+  "gravacoes_por_divisao": {
+    "fora do conjunto anotado": 47,
+    "test": 2,
+    "train": 5,
+    "val": 1
+  },
+  "imagens_do_mesmo_dia_de_video_de_teste": 583,
+  "periodo": [
+    "2024-04-04 06:24:24",
+    "2024-12-03 10:57:21"
+  ]
+}

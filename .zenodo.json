@@ -1,0 +1,248 @@
+{
+  "title": "Code, models and data for monitoring floating litter with existing low-frame-rate CCTV (Canal do Cavouco, Recife)",
+  "version": "1.0.0",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Cardoso, Jean Firmino",
+      "affiliation": "Universidade Federal de Pernambuco, Department of Nuclear Energy",
+      "orcid": "0000-0001-6092-713X"
+    },
+    {
+      "name": "Barbosa, Ana Sofia da Silva",
+      "affiliation": "Universidade Federal de Pernambuco, Centre for Informatics"
+    },
+    {
+      "name": "Sales, Aldo Torres",
+      "affiliation": "Universidade Federal de Pernambuco, Department of Nuclear Energy",
+      "orcid": "0000-0003-2585-3221"
+    },
+    {
+      "name": "Albuquerque, Allan de Almeida",
+      "affiliation": "Universidade Federal de Pernambuco, Department of Nuclear Energy",
+      "orcid": "0000-0002-1305-3182"
+    },
+    {
+      "name": "Pacheco, Ana Paula Lima",
+      "affiliation": "Universidade Federal de Pernambuco, Department of Chemical Engineering",
+      "orcid": "0000-0002-3912-820X"
+    },
+    {
+      "name": "Rodrigues, Arivânia Bandeira",
+      "affiliation": "Universidade Federal de Pernambuco, Department of Civil and Environmental Engineering",
+      "orcid": "0000-0003-0452-0006"
+    },
+    {
+      "name": "Coutinho, Artur Paiva",
+      "affiliation": "Universidade Federal de Pernambuco, Agreste Academic Centre",
+      "orcid": "0000-0002-0644-0037"
+    },
+    {
+      "name": "Sampaio, Augusto Cezar Alves",
+      "affiliation": "Universidade Federal de Pernambuco, Centre for Informatics",
+      "orcid": "0000-0001-6593-577X"
+    },
+    {
+      "name": "Hammecker, Claude",
+      "affiliation": "IRD, UMR LISAH, Montpellier",
+      "orcid": "0000-0001-5594-4891"
+    },
+    {
+      "name": "Santos, Cíntia Rafaela Lima dos",
+      "affiliation": "Autarquia de Manutenção e Limpeza Urbana do Recife (EMLURB)",
+      "orcid": "0000-0002-7474-987X"
+    },
+    {
+      "name": "Silva, Daiane Francisca do Nascimento",
+      "affiliation": "Universidade Federal de Pernambuco, Department of Nuclear Energy",
+      "orcid": "0000-0002-1057-7335"
+    },
+    {
+      "name": "Silva, Damires Braz da",
+      "affiliation": "Autarquia de Manutenção e Limpeza Urbana do Recife (EMLURB)",
+      "orcid": "0000-0002-6374-6163"
+    },
+    {
+      "name": "Duarte, Daniel Amancio",
+      "affiliation": "Universidade Federal de Pernambuco, Department of Nuclear Energy",
+      "orcid": "0000-0003-3368-910X"
+    },
+    {
+      "name": "Vasconcelos, Diogo César Augusto Pereira de",
+      "affiliation": "Universidade Federal de Pernambuco, Department of Nuclear Energy",
+      "orcid": "0000-0002-1489-4450"
+    },
+    {
+      "name": "Alves, Edevaldo Miguel",
+      "affiliation": "Universidade Federal de Pernambuco, Agreste Academic Centre",
+      "orcid": "0000-0002-1709-0861"
+    },
+    {
+      "name": "De França, Elvis Joacir",
+      "affiliation": "Centro Regional de Ciências Nucleares do Nordeste (CRCN-NE/CNEN)",
+      "orcid": "0000-0002-0027-2028"
+    },
+    {
+      "name": "Dutra, Emmanuel Damilano",
+      "affiliation": "Universidade Federal de Pernambuco, Department of Nuclear Energy",
+      "orcid": "0000-0002-3245-2795"
+    },
+    {
+      "name": "Medeiros, Erika Valente de",
+      "affiliation": "Universidade Federal do Agreste de Pernambuco",
+      "orcid": "0000-0001-5543-9414"
+    },
+    {
+      "name": "Nunes, Frederico Dias",
+      "affiliation": "Universidade Federal de Pernambuco, Department of Nuclear Energy",
+      "orcid": "0000-0003-4040-8281"
+    },
+    {
+      "name": "Cabral, Jaime Joaquim da Silva Pereira",
+      "affiliation": "Universidade de Pernambuco, Escola Politécnica; Universidade Federal de Pernambuco, Department of Civil and Environmental Engineering",
+      "orcid": "0000-0002-1348-8004"
+    },
+    {
+      "name": "Martins, Jean",
+      "affiliation": "Université Grenoble Alpes, Institut des Géosciences de l'Environnement",
+      "orcid": "0000-0003-0314-1311"
+    },
+    {
+      "name": "Cajueiro, João Paulo Cerquinho",
+      "affiliation": "Universidade Federal de Pernambuco, Department of Mechanical Engineering",
+      "orcid": "0000-0001-9571-1531"
+    },
+    {
+      "name": "Barbosa, José Antonio",
+      "affiliation": "Universidade Federal de Pernambuco, Department of Geology",
+      "orcid": "0000-0001-8754-6310"
+    },
+    {
+      "name": "Souza, José Fernando Oliveira de",
+      "affiliation": "Universidade Federal de Pernambuco, Department of Nuclear Energy"
+    },
+    {
+      "name": "Antonino, José Mário Torres",
+      "affiliation": "Autarquia de Manutenção e Limpeza Urbana do Recife (EMLURB)",
+      "orcid": "0000-0002-5459-3708"
+    },
+    {
+      "name": "Lima, José Romualdo de Sousa",
+      "affiliation": "Universidade Federal do Agreste de Pernambuco",
+      "orcid": "0000-0003-2983-4650"
+    },
+    {
+      "name": "Lassabatere, Laurent",
+      "affiliation": "ENTPE, UMR 5023 LEHNA, Vaulx-en-Velin",
+      "orcid": "0000-0002-8625-5455"
+    },
+    {
+      "name": "Spadini, Lorenzo",
+      "affiliation": "Université Grenoble Alpes, Institut des Géosciences de l'Environnement",
+      "orcid": "0000-0002-6170-6344"
+    },
+    {
+      "name": "Gondim, Manuella Virginia Salgueiro",
+      "affiliation": "Universidade Federal de Pernambuco, Department of Nuclear Energy",
+      "orcid": "0000-0002-7317-1885"
+    },
+    {
+      "name": "Brito, Marcio Fernando Paixão de",
+      "affiliation": "Universidade Federal de Pernambuco, Department of Nuclear Energy",
+      "orcid": "0000-0002-7644-1035"
+    },
+    {
+      "name": "Holanda, Marco Aurelio Calixto Ribeiro de",
+      "affiliation": "Universidade Federal de Pernambuco, Department of Nuclear Energy",
+      "orcid": "0000-0002-0860-2458"
+    },
+    {
+      "name": "Corrêa, Marcus Metri",
+      "affiliation": "Universidade Federal Rural de Pernambuco",
+      "orcid": "0000-0002-9506-8969"
+    },
+    {
+      "name": "Moura, Micaella Raíssa Falcão de",
+      "affiliation": "Universidade Católica de Pernambuco",
+      "orcid": "0000-0002-8710-3429"
+    },
+    {
+      "name": "Silva, Pedro Oliveira da",
+      "affiliation": "Autarquia de Manutenção e Limpeza Urbana do Recife (EMLURB)",
+      "orcid": "0000-0001-6554-0073"
+    },
+    {
+      "name": "Heck, Richard John",
+      "affiliation": "University of Guelph, School of Environmental Sciences",
+      "orcid": "0000-0003-4613-439X"
+    },
+    {
+      "name": "Menezes, Rômulo Simões Cezar",
+      "affiliation": "Universidade Federal de Pernambuco, Department of Nuclear Energy",
+      "orcid": "0000-0001-8740-366X"
+    },
+    {
+      "name": "Soares, Sergio Castelo Branco",
+      "affiliation": "Universidade Federal de Pernambuco, Centre for Informatics",
+      "orcid": "0000-0002-4428-2535"
+    },
+    {
+      "name": "Santos Neto, Severino Martins dos",
+      "affiliation": "Universidade Federal de Pernambuco, Sertão Academic Centre",
+      "orcid": "0000-0003-2940-2129"
+    },
+    {
+      "name": "Silva, Simone Rosa da",
+      "affiliation": "Universidade de Pernambuco, Escola Politécnica",
+      "orcid": "0000-0001-7138-7546"
+    },
+    {
+      "name": "Montenegro, Suzana Maria Gico Lima",
+      "affiliation": "Universidade Federal de Pernambuco, Department of Civil and Environmental Engineering",
+      "orcid": "0000-0002-2520-5761"
+    },
+    {
+      "name": "Ren, Tsang Ing",
+      "affiliation": "Universidade Federal de Pernambuco, Centre for Informatics",
+      "orcid": "0000-0002-3677-0264"
+    },
+    {
+      "name": "Soares, Willames de Albuquerque",
+      "affiliation": "Universidade de Pernambuco, Escola Politécnica",
+      "orcid": "0000-0003-3268-7241"
+    },
+    {
+      "name": "Milian Pérez, Daniel",
+      "affiliation": "Universidade Federal de Pernambuco, Department of Nuclear Energy",
+      "orcid": "0000-0002-3172-0508"
+    },
+    {
+      "name": "Antonino, Antonio Celso Dantas",
+      "affiliation": "Universidade Federal de Pernambuco, Department of Nuclear Energy",
+      "orcid": "0000-0002-4120-9404"
+    }
+  ],
+  "keywords": [
+    "floating litter",
+    "macroplastic",
+    "CCTV",
+    "object detection",
+    "YOLO",
+    "multi-object tracking",
+    "urban canal",
+    "tidal canal",
+    "rainfall",
+    "Recife",
+    "PROSHEA"
+  ],
+  "description": "Code, trained detectors and derived data of two studies of floating litter counted with an existing 1-frame-per-second security camera on the Canal do Cavouco, a tidal urban drainage canal in Recife, Brazil (data of the PROSHEA-COSTEIRA project, CNPq 409817/2022-8): leakage-free detection, low-frame-rate tracking and bidirectional counting (companion paper submitted to Water Research), and the rain, tide and seasonal dynamics of litter crossings over 2024–2026 (companion paper submitted to Environmental Pollution). The annotated frames are included at 640 x 640 px, as already published on Roboflow Universe under CC BY 4.0, with their splits and the reference trajectories derived from them; the raw video and the full-resolution camera frames are not (more than 2 TB; available on request after evaluation by the PROSHEA-COSTEIRA team).",
+  "notes": "Funding: CNPq Process No. 409817/2022-8 (PROSHEA-COSTEIRA); FACEPE IBPG-1473-3.09/25 and APQ-1428-3.01/25 (MAISSER-PE); PRH-ANP/FAPESP 2025/17670-6 and 2025/03556-7 (PRH-48/UFPE); CAPES Finance Code 001. Licences: code MIT; derived data and annotated frames CC BY 4.0; trained detector weights AGPL-3.0 (Ultralytics), as detailed in LICENSE-DATA.md.",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/DOMFIRMUS/cavouco-litter-cctv",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

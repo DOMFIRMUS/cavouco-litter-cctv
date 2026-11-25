@@ -1,0 +1,10 @@
+divisao,subconjunto,imagens,sem_rotulo,videos,non-plastic,plastic,unidentified
+video,test,484,26,10,105,246,143
+video,train,1666,44,32,490,992,844
+video,val,465,17,17,177,151,149
+temporal,test,570,4,21,261,22,325
+temporal,train,1866,83,33,467,1257,745
+temporal,val,179,0,5,44,110,66
+roboflow,test,253,6,55,79,143,109
+roboflow,train,1848,62,57,537,973,811
+roboflow,valid,514,19,57,156,273,216

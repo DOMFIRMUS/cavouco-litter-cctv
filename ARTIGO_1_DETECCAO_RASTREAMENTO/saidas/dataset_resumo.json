@@ -1,0 +1,25 @@
+{
+  "n_imagens": 2615,
+  "n_instancias": 3297,
+  "n_videos": 59,
+  "originais_recuperados": 2576,
+  "frac_originais": 0.9850860420650096,
+  "periodo": [
+    "2024-06-18 05:37:20",
+    "2024-09-30 11:50:28"
+  ],
+  "instancias_por_classe": {
+    "plastic": 1389,
+    "unidentified": 1136,
+    "non-plastic": 772
+  },
+  "lado_mediano_px": {
+    "non-plastic": 71.4,
+    "plastic": 65.0,
+    "unidentified": 39.9
+  },
+  "vazamento_roboflow_5s": {
+    "valid": 0.9902723735408561,
+    "test": 1.0
+  }
+}

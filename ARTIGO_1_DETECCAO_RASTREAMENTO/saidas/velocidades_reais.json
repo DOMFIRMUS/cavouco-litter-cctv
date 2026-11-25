@@ -1,0 +1,44 @@
+{
+  "vel_media": 28.466648313879958,
+  "vel_desvio": 5.91479486052517,
+  "vel_p90": 71.99669227752761,
+  "frac_acima_100": 0.04482906901741561,
+  "frac_montante": 0.028039254956939715,
+  "tam_mediana": 59.58253204589412,
+  "tam_sigma_log": 0.49942000760148403,
+  "fonte_velocidade": "trilhas de lixo aceitas da vista 3, 2024-08-30 a 2025-07-11, 9986 trilhas (9302 em movimento)",
+  "fonte_tamanho": "3297 caixas do conjunto anotado PROSHEA",
+  "n_trilhas": 9986,
+  "n_trilhas_movimento": 9302,
+  "n_janelas_desvio": 1158,
+  "inicio": "2024-08-30",
+  "fim": "2025-07-11",
+  "n_dias": 163,
+  "trajetorias_humanas": {
+    "2": {
+      "n": 132,
+      "mediana": 59.26129706028911,
+      "p90_abs": 81.9509429267333,
+      "frac_montante": 0.0,
+      "desvio_no_video_mediana": 11.150672078764146
+    },
+    "3": {
+      "n": 21,
+      "mediana": 38.44610633565588,
+      "p90_abs": 52.544875889844974,
+      "frac_montante": 0.0,
+      "desvio_no_video_mediana": 16.399162277586587
+    }
+  },
+  "of_vel_media": 6.510082948615372,
+  "of_vel_p90": 24.01911118284877,
+  "of_desvio_medianas_10min": 6.7886459149712,
+  "of_n_pares": 648376,
+  "of_n_pares_movimento": 437933,
+  "of_inicio": "2024-08-30",
+  "of_fim": "2025-07-11",
+  "of_n_gravacoes_vista3": 7569,
+  "of_n_gravacoes_usadas": 3713,
+  "of_n_sem_fluxo": 3856,
+  "of_gravacoes_ilegiveis": []
+}

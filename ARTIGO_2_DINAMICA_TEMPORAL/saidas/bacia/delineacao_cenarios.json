@@ -1,0 +1,133 @@
+{
+ "info": {
+  "cav_len_osm_m": 5473.612271725575,
+  "s_bank_m": 5412.897333193903,
+  "bank_lonlat": [
+   -34.9262101875964,
+   -8.039330431043503
+  ],
+  "junction_lonlat": [
+   -34.9257076,
+   -8.039106600000007
+  ],
+  "n_trib": 2,
+  "trib_ids": [
+   199663968,
+   772281207
+  ]
+ },
+ "cenarios": {
+  "cavouco_afluentes|queima5m|exut60m": {
+   "area_km2": 2.775,
+   "outlet_lonlat": [
+    -34.926183226247154,
+    -8.039382299442114
+   ],
+   "n_parts": 1
+  },
+  "cavouco_afluentes|queima5m|exut150m": {
+   "area_km2": 2.765,
+   "outlet_lonlat": [
+    -34.92700082345154,
+    -8.039649683391056
+   ],
+   "n_parts": 1
+  },
+  "cavouco_afluentes|queima10m|exut60m": {
+   "area_km2": 2.775,
+   "outlet_lonlat": [
+    -34.926183226247154,
+    -8.039382299442114
+   ],
+   "n_parts": 1
+  },
+  "cavouco_afluentes|queima10m|exut150m": {
+   "area_km2": 2.764,
+   "outlet_lonlat": [
+    -34.92700082345154,
+    -8.039649683391056
+   ],
+   "n_parts": 1
+  },
+  "cavouco_afluentes|queima20m|exut60m": {
+   "area_km2": 2.775,
+   "outlet_lonlat": [
+    -34.926183226247154,
+    -8.039382299442114
+   ],
+   "n_parts": 1
+  },
+  "cavouco_afluentes|queima20m|exut150m": {
+   "area_km2": 2.764,
+   "outlet_lonlat": [
+    -34.92700082345154,
+    -8.039649683391056
+   ],
+   "n_parts": 1
+  },
+  "rede_osm_toda|queima5m|exut60m": {
+   "area_km2": 3.292,
+   "outlet_lonlat": [
+    -34.926183226247154,
+    -8.039382299442114
+   ],
+   "n_parts": 1
+  },
+  "rede_osm_toda|queima5m|exut150m": {
+   "area_km2": 3.282,
+   "outlet_lonlat": [
+    -34.92700082345154,
+    -8.039649683391056
+   ],
+   "n_parts": 1
+  },
+  "rede_osm_toda|queima10m|exut60m": {
+   "area_km2": 3.292,
+   "outlet_lonlat": [
+    -34.926183226247154,
+    -8.039382299442114
+   ],
+   "n_parts": 1
+  },
+  "rede_osm_toda|queima10m|exut150m": {
+   "area_km2": 3.281,
+   "outlet_lonlat": [
+    -34.92700082345154,
+    -8.039649683391056
+   ],
+   "n_parts": 1
+  },
+  "rede_osm_toda|queima20m|exut60m": {
+   "area_km2": 3.292,
+   "outlet_lonlat": [
+    -34.926183226247154,
+    -8.039382299442114
+   ],
+   "n_parts": 1
+  },
+  "rede_osm_toda|queima20m|exut150m": {
+   "area_km2": 3.281,
+   "outlet_lonlat": [
+    -34.92700082345154,
+    -8.039649683391056
+   ],
+   "n_parts": 1
+  }
+ },
+ "sub_caiara": {
+  "cavouco_afluentes": {
+   "caiara_area_km2": 0.591,
+   "outlet_lonlat": [
+    -34.93163046483882,
+    -8.040441594465952
+   ]
+  },
+  "rede_osm_toda": {
+   "caiara_area_km2": 1.109,
+   "outlet_lonlat": [
+    -34.93163046483882,
+    -8.040441594465952
+   ]
+  }
+ }
+}

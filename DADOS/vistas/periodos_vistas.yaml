@@ -1,0 +1,51 @@
+# Períodos de cada enquadramento da câmera PTZ do Canal do Cavouco.
+# Definidos por inspeção visual das pranchas diárias (DADOS/vistas/pranchas/, uma miniatura
+# por dia às ~10 h) em 26/10/2026. Cada gravação é depois conferida por `cavouco.vistas`:
+# se a miniatura não se parecer com a vista do seu período (troca de preset, como as vistas
+# abertas das quartas-feiras em jun–jul/2024), ela vira vista 0 ("outra") e sai das séries.
+# `contavel: false` = vista sem geometria de contagem (usada só para outras análises).
+vistas:
+  1:
+    nome: ecobarreira_aberta
+    desde: 2024-03-30
+    ate: 2024-04-25
+    descricao: vista aberta do canal com a ecobarreira flutuante; legenda "Canal do Cavouco SD"
+    contavel: false
+  2:
+    nome: zoom_agua_2024
+    desde: 2024-06-07
+    ate: 2024-07-27
+    descricao: zoom na superfície da água, muro pouco visível no canto superior esquerdo
+    contavel: true
+  3:
+    nome: zoom_agua_muro_diagonal
+    desde: 2024-08-30
+    ate: 2025-07-11
+    descricao: zoom na água com o topo do muro em diagonal no canto superior esquerdo
+    contavel: true
+  4:
+    nome: aberta_muro_plantas
+    desde: 2026-03-03
+    ate: 2026-04-18
+    descricao: vista mais aberta, muro no alto e plantas em primeiro plano embaixo
+    contavel: true
+  6:
+    nome: aberta_2024_preset
+    dentro_de: 2
+    descricao: >-
+      preset aberto usado em jun–jul/2024 (quartas-feiras pela manhã e outros horários): canal visto de
+      longe com plantas e, às vezes, a ecobarreira; aparece dentro do período da vista 2
+    contavel: false
+    sementes: ["20240612100000_20240612103000", "20240619100000_20240619103000", "20240619110000_20240619113001",
+               "20240619113001_20240619120001", "20240619120001_20240619123000", "20240627170000_20240627173000",
+               "20240703093000_20240703093003", "20240703103000_20240703110001", "20240710103001_20240710110000",
+               "20240717093000_20240717100000"]
+  5:
+    nome: zoom_agua_2026
+    desde: 2026-04-19
+    ate: 2026-06-13
+    descricao: zoom na água com grama no canto inferior direito, sem muro
+    contavel: true
+# Observações das pranchas:
+# - jan/2026: a câmera ficou em modo infravermelho também de dia (sem detecção diurna possível).
+# - 2025-02-05, 2025-01-25, 2025-07-10, 2026-04-05: chuva forte (anéis por toda a superfície).
